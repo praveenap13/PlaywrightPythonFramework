@@ -77,3 +77,7 @@ class CheckoutPage(BasePage):
     def verify_order_complete(self, message: str = "Thank you for your order!") -> None:
         """Verify that the order confirmation is displayed."""
         expect(self.page.locator(self.COMPLETE_HEADER)).to_have_text(message)
+
+    def verify_order_complete2(self, message: str = "Thank you for your order!") -> None:
+        """Verify that the order confirmation is displayed."""
+        expect(self.page.locator(self.COMPLETE_HEADER)).to_have_text(message)
