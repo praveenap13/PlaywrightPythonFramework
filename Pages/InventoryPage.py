@@ -9,7 +9,7 @@ class InventoryPage(BasePage):
     """Page object for the SauceDemo inventory page."""
 
     URL = "https://www.saucedemo.com/inventory.html"
-
+    INVENTORY_CONTAINER1 = "[data-test='inventory-container']"
     INVENTORY_CONTAINER = "[data-test='inventory-container']"
     INVENTORY_ITEM = "[data-test='inventory-item']"
     SHOPPING_CART_LINK = "[data-test='shopping-cart-link']"
