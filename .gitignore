@@ -5,3 +5,5 @@ venv/
 *.py[cod]
 Reports/*
 !Reports/.gitkeep
+../.DS_Store
+.DS_Store
